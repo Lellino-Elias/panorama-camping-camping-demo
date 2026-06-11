@@ -17,8 +17,7 @@ const panoramaCamping: CampsiteConfig = {
   brandKind: "Camping",
   regionLong: "Salzburg · Salzburger Land · Österreich",
 
-  theme: "alpin",
-  heroVariant: "left",
+  heroVariant: "center",
 
   claim: "Über den Dächern von Salzburg",
   claimEmphasis: "den Dächern",
@@ -129,7 +128,6 @@ const panoramaCamping: CampsiteConfig = {
   },
 
   kontakt: {
-    coords: { lat: 47.798135, lng: 13.046481 },
     tel: "+43 662 450652",
     telHref: "tel:+43662450652",
     mail: "info@panorama-camping.at",
