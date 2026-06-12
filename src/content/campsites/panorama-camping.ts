@@ -128,6 +128,7 @@ const panoramaCamping: CampsiteConfig = {
   },
 
   kontakt: {
+    coords: { lat: 47.828412, lng: 13.051895 },
     tel: "+43 662 450652",
     telHref: "tel:+43662450652",
     mail: "info@panorama-camping.at",
